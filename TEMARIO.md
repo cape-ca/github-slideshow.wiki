@@ -1,16 +1,16 @@
 - Actualidad redes sociales
 - Affiche
-- Coberturas de las Empresas 
-- Opinion
+- Coberturas 
+- Ideas + Opinion
 - Internacional
 - Filosofia y Ciencia
 - Evasion
 - Sanate
 - Deportes
-- Riqueza
-- Comestibles
+- Riqueza + Economia
+- Comestibles + Alimentos
 
-
+=======================
 - Informar
 - Persuadir
 - Promover
