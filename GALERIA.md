@@ -1,0 +1,2 @@
+_ FOTOS
+_ VIDEOS
