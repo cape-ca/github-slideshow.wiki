@@ -1,0 +1,4 @@
+- Local
+- Regional
+- Nacional
+- Internacional
